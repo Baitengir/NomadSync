@@ -35,3 +35,12 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Maven ###
+target/
+
+### Claude Code ###
+.claude/
+
+### Secrets ###
+src/main/resources/bot.properties
